@@ -1,0 +1,8 @@
+//3. **Middleware is called Proxy here.** The file is `proxy.ts`, not `middleware.ts`. (Docs will explain more deeply, but it is not implemented yet).
+//4. **`params` is a Promise in Next.js 16.** Always `await params` in pages and route handlers.
+//5. **Authenticate in every Server Function and Route Handler.** The Proxy is not a substitute for server-side auth checks.
+//6. **All DB queries must be scoped to the authenticated user.** Never trust URL params alone for ownership.
+//7. **No `any` types.** TypeScript strict mode is enforced.
+//8. **Use `cn()` for all className assembly.** Import from `@/lib/utils`.
+//9. **Use the `@/` import alias** for all internal imports.
+
